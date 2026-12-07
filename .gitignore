@@ -1,0 +1,9 @@
+# Local and generated files
+**/build/
+**/.gradle/
+**/local.properties
+.idea/
+*.iml
+
+# Firebase config: supply your own
+**/google-services.json
